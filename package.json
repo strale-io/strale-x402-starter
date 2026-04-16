@@ -1,0 +1,19 @@
+{
+  "name": "strale-x402-starter",
+  "version": "1.0.0",
+  "description": "Minimal x402 pay-per-use example for Strale data capabilities on Base mainnet",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/strale-io/strale-x402-starter"
+  },
+  "keywords": ["x402", "strale", "ai-agents", "base", "usdc", "pay-per-use"]
+}
